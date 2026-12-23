@@ -1,1 +1,51 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #182230;
+  background: #f3f6fa;
+}
+.hero {
+  min-height: 88vh;
+  padding: 24px;
+  color: white;
+  background: linear-gradient(135deg, #163b68, #2876a8);
+}
+.hero.small { min-height: 75vh; }
+.navigation {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navigation a { color: white; text-decoration: none; }
+.brand { font-size: 1.35rem; font-weight: bold; }
+.hero-content {
+  max-width: 720px;
+  margin: 90px auto 40px;
+  text-align: center;
+}
+.logo { width: 82px; height: 82px; }
+.eyebrow { letter-spacing: .14em; font-size: .8rem; }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin: 14px 0; }
+p { line-height: 1.7; }
+button, .button-link {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 20px;
+  margin-top: 14px;
+  color: #163b68;
+  background: white;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+#message { min-height: 28px; font-weight: bold; }
+footer { padding: 22px; text-align: center; color: #536273; }
+@media (max-width: 600px) {
+  .hero { min-height: 82vh; }
+  .hero-content { margin-top: 65px; }
+}
 
