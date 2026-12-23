@@ -1,0 +1,10 @@
+PROJET DE TEST — GITHUB PAGES
+
+1. Décompressez ce dossier sur votre ordinateur.
+2. Ouvrez index.html dans un navigateur pour tester le site localement.
+3. Vérifiez le bouton « Tester JavaScript », le logo et le lien « À propos ».
+4. Importez le CONTENU de ce dossier dans la racine de votre Repository GitHub.
+   Important : index.html doit être directement à la racine du Repository.
+5. Activez GitHub Pages depuis Settings > Pages.
+
+Ce projet est volontairement statique : il ne nécessite ni serveur ni base de données.
